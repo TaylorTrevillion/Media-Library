@@ -73,4 +73,4 @@ export default defineConfig([
 ])
 
 ```
-Kaylynn Was Here
+Kaylynn was here.
