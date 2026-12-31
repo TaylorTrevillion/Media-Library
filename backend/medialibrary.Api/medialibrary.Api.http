@@ -1,0 +1,11 @@
+@medialibrary.Api_HostAddress = http://localhost:5014
+
+GET {{medialibrary.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{medialibrary.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
